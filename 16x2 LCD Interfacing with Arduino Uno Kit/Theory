@@ -1,1 +1,5 @@
+A Liquid Crystal Display (LCD) is an electronic display used to display text, numbers and characters. A 16×2 LCD can display 16 characters in each of its two rows. It uses liquid crystal technology to control the passage of light and display information.
 
+In Arduino, an LCD can be interfaced using digital pins or an I2C module. The I2C module reduces the number of connections required. The LiquidCrystal_I2C library is commonly used to initialize the display, print messages, scroll text and create custom characters.
+
+LCDs are widely used in embedded systems, robotics, digital instruments and electronic control panels.
