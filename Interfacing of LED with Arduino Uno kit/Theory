@@ -1,1 +1,3 @@
+A Light Emitting Diode (LED) is an electronic component that emits light when electric current passes through it in the forward direction. It has two terminals: anode (positive) and cathode (negative). An LED is interfaced with the Arduino Uno by connecting its anode to a digital output pin through a current-limiting resistor and its cathode to GND. Arduino controls the LED using the pinMode() and digitalWrite() functions to turn it ON and OFF.
 
+LEDs are commonly used in indicator lights, display systems, traffic signals and status monitoring applications.
